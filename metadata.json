@@ -1,0 +1,6 @@
+{
+  "name": "PlantID",
+  "description": "Mobile-first plant identification, regional common names, care guidance, and visible plant disease assessment powered by Pl@ntNet, vision AI, and Make.com orchestration.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
